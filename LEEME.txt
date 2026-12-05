@@ -1,0 +1,23 @@
+INVITACIÓN DIGITAL — PRIMERA COMUNIÓN DE SALOMÉ
+
+Esta versión NO necesita carpeta assets. El fondo floral está en la misma carpeta que index.html y styles.css.
+
+ARCHIVOS PRINCIPALES:
+- index.html
+- styles.css
+- script.js
+- fondo-floral-comunion.webp
+- Primera Comunión entre Flores y Fe-Photoroom.png
+- salome.ics
+
+PARA SUBIR A GITHUB:
+1. Descomprime este ZIP.
+2. Abre la carpeta invitacion_salome.
+3. Sube TODOS los archivos que están dentro directamente a la raíz de tu repositorio (no subas solo index.html).
+4. Comprueba que index.html, styles.css y fondo-floral-comunion.webp estén al mismo nivel.
+5. Haz Commit changes y espera a que GitHub Pages publique.
+
+IMPORTANTE:
+No crees una carpeta llamada assets. Ya no se utiliza.
+El nombre del fondo debe conservarse exactamente como:
+fondo-floral-comunion.webp
